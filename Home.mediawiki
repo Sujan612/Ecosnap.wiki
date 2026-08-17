@@ -1,0 +1,4 @@
+[EcoSnap_Project_Documentation.md](https://github.com/user-attachments/files/31141319/EcoSnap_Project_Documentation.md)
+<img width="639" height="517" alt="ecosnap_ui1" src="https://github.com/user-attachments/assets/465de197-8b04-4c86-b5bf-ae02de53409f" />
+<img width="794" height="506" alt="ecosnapuidemo2" src="https://github.com/user-attachments/assets/a78180a0-0bcd-4e70-9972-8023d82a9faf" />
+<img width="960" height="508" alt="ecosnapUiDemo3" src="https://github.com/user-attachments/assets/d2ae0033-e50d-4dba-b23d-244a7d82ff20" />
